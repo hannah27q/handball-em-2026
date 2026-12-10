@@ -1,0 +1,14 @@
+{
+  "name": "handball-em-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persönliche App zur Handball-EM der Frauen 2026",
+  "type": "module",
+  "scripts": {
+    "update": "node scripts/update-data.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0"
+  }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e2f5a">
+<title>Handball-EM 2026</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#heute">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><use href="#ball"/></svg>
+      <span><b>Handball-EM</b> Frauen<span class="yr"> 2026</span></span>
+    </a>
+    <button class="refresh" id="refresh" type="button" title="Daten aktualisieren">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span id="updated">…</span>
+    </button>
+  </div>
+  <nav class="tabs" aria-label="Bereiche">
+    <a href="#heute" data-r="heute">Heute</a>
+    <a href="#spielplan" data-r="spielplan">Spielplan</a>
+    <a href="#tabellen" data-r="tabellen">Tabellen</a>
+    <a href="#baum" data-r="baum">Turnierbaum</a>
+    <a href="#statistiken" data-r="statistiken">Statistiken</a>
+  </nav>
+</header>
+
+<main id="view" class="view" tabindex="-1">
+  <p class="loading">Daten werden geladen …</p>
+</main>
+
+<footer class="foot">
+  Daten: <a href="https://history.eurohandball.com/ech/women/2026/" target="_blank" rel="noopener">EHF</a> · Anpfiffzeiten in deutscher Zeit · Persönliche App, kein offizielles Angebot
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ball" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="18" fill="#fff"/>
+    <circle cx="20" cy="20" r="18" fill="none" stroke="#ff5b3a" stroke-width="3"/>
+    <path d="M6 14c8 4 20 4 28 0M6 26c8-4 20-4 28 0M20 2c-6 10-6 26 0 36" fill="none" stroke="#0e2f5a" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<script src="app.js"></script>
+</body>
+</html>
