@@ -307,10 +307,17 @@ async function main() {
     while (queue.length) {
       const m = queue.shift();
       const start = m.date ? new Date(dateOnlyIso(m.date)).getTime() : 0;
-      // Spiele, die länger als 1 Tag zurückliegen, ändern sich nicht mehr: dauerhaft cachen
-      const finished = start && now - start > 36 * 3600_000;
-      const html = await cached(`match-${m.no}.html`, finished ? Infinity : 5, () => fetchText(BASE + m.href));
-      details.set(m.no, parseMatchPage(html));
+      // Gespielte Spiele, die länger als 1 Tag zurückliegen, ändern sich nicht mehr: dauerhaft cachen.
+      // Eine zwischengespeicherte Seite ohne Ergebnis wird dagegen immer neu geladen.
+      const old = start && now - start > 36 * 3600_000;
+      let html = await cached(`match-${m.no}.html`, old ? Infinity : 5, () => fetchText(BASE + m.href));
+      let d = parseMatchPage(html);
+      if (old && !(d.homeScore + d.awayScore > 0)) {
+        html = await fetchText(BASE + m.href);
+        await writeFile(join(CACHE, `match-${m.no}.html`), html);
+        d = parseMatchPage(html);
+      }
+      details.set(m.no, d);
     }
   };
   await Promise.all(Array.from({ length: 4 }, worker));
