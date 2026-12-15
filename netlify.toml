@@ -1,0 +1,21 @@
+# Netlify veröffentlicht den Ordner public/ unverändert, ein Build ist nicht nötig.
+# Neue Daten kommen über die GitHub Action (.github/workflows/update-data.yml).
+[build]
+  publish = "public"
+  command = ""
+
+# Daten nie zwischenspeichern, damit die App immer den neuesten Stand zeigt
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "no-cache"

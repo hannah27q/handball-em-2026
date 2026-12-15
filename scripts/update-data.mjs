@@ -379,8 +379,16 @@ async function main() {
     scorers,
     news,
   };
-  await writeFile(OUT, JSON.stringify(data, null, 1));
+  // Nur schreiben, wenn sich inhaltlich etwas geändert hat (sonst unnötige Commits und Deploys)
+  let previous = null;
+  try { previous = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
+  const strip = (d) => JSON.stringify({ ...d, updatedAt: null });
   const played = out.filter((m) => m.played).length;
+  if (previous && strip(previous) === strip(data)) {
+    log(`Keine Änderungen (${played} von ${out.length} Spielen gespielt).`);
+    return;
+  }
+  await writeFile(OUT, JSON.stringify(data, null, 1));
   log(`Fertig: ${out.length} Spiele (${played} gespielt), ${scorers.length} Torschützinnen, ${news.length} News → ${OUT}`);
 }
 

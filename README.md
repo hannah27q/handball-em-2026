@@ -44,4 +44,8 @@ Die EHF gibt Anpfiffzeiten in Ortszeit an. Das Skript rechnet sie anhand des Spi
 
 Tabellen-Regeln im Szenario-Rechner (wie EHF): Sieg 2 Punkte, Unentschieden 1. Bei Punktgleichheit zählt nach Abschluss aller Gruppenspiele der direkte Vergleich (Punkte, Differenz, Tore), vorher Tordifferenz und erzielte Tore.
 
-Der Ordner `public/` ist eine reine statische Seite und kann auf jedem Webspace liegen (z. B. GitHub Pages, Netlify). Dann müssen die Daten regelmäßig per `npm run update` erneuert werden, z. B. mit einer GitHub Action.
+## Online auf dem Handy (Netlify)
+
+- `.github/workflows/update-data.yml` holt vom 3. bis 21. Dezember zwischen 9 und 24 Uhr alle 15 Minuten neue Daten und committet sie, wenn sich etwas geändert hat. Von Hand starten: GitHub → Actions → „Daten aktualisieren“ → „Run workflow“.
+- `netlify.toml` lässt Netlify den Ordner `public/` ohne Build veröffentlichen. Jeder neue Daten-Commit wird automatisch online gestellt.
+- Der Knopf „Stand …“ lädt online nur die neueste veröffentlichte Datei nach. Die App fragt außerdem alle 2 Minuten selbst nach.
