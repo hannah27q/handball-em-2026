@@ -521,7 +521,9 @@ async function refresh(manual) {
   const btn = $('#refresh');
   btn.classList.add('spin');
   try {
-    if (manual) { try { await fetch('api/update', { method: 'POST' }); } catch {} }
+    // Nur der lokale Server (npm start) kann Daten neu von der EHF holen; online lädt der Knopf die neueste Datei
+    const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+    if (manual && local) { try { await fetch('api/update', { method: 'POST' }); } catch {} }
     await load();
     render({ keepScroll: true });
   } catch (err) {
