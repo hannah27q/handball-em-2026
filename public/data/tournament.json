@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T03:33:53.015Z",
+ "updatedAt": "2026-12-16T18:44:04.127Z",
  "source": "https://history.eurohandball.com/ech/women/2026/",
  "teams": {
   "Montenegro": {
@@ -575,6 +575,19 @@
     },
     {
      "rank": 2,
+     "code": "FRA",
+     "name": "France",
+     "points": 7,
+     "diff": 30,
+     "goalsFor": 144,
+     "goalsAgainst": 114,
+     "lost": 1,
+     "drawn": 1,
+     "won": 3,
+     "played": 5
+    },
+    {
+     "rank": 3,
      "code": "NED",
      "name": "Netherlands",
      "points": 6,
@@ -584,19 +597,6 @@
      "lost": 1,
      "drawn": 0,
      "won": 3,
-     "played": 4
-    },
-    {
-     "rank": 3,
-     "code": "FRA",
-     "name": "France",
-     "points": 5,
-     "diff": 22,
-     "goalsFor": 121,
-     "goalsAgainst": 99,
-     "lost": 1,
-     "drawn": 1,
-     "won": 2,
      "played": 4
     },
     {
@@ -630,13 +630,13 @@
      "code": "CRO",
      "name": "Croatia",
      "points": 1,
-     "diff": -39,
-     "goalsFor": 88,
-     "goalsAgainst": 127,
-     "lost": 3,
+     "diff": -47,
+     "goalsFor": 103,
+     "goalsAgainst": 150,
+     "lost": 4,
      "drawn": 1,
      "won": 0,
-     "played": 4
+     "played": 5
     }
    ]
   }
@@ -19898,17 +19898,331 @@
    "kickoff": "2026-12-16T14:30:00.000Z",
    "home": "Croatia",
    "away": "France",
-   "homeScore": null,
-   "awayScore": null,
-   "halftime": null,
-   "played": false,
+   "homeScore": 15,
+   "awayScore": 23,
+   "halftime": [
+    7,
+    14
+   ],
+   "played": true,
    "venue": "Spodek Arena",
    "city": "Katowice",
    "country": "POL",
-   "spectators": null,
-   "sevenM": null,
-   "timeouts": null,
-   "players": null,
+   "spectators": 515,
+   "sevenM": {
+    "home": {
+     "attempts": 4,
+     "goals": 3
+    },
+    "away": {
+     "attempts": 6,
+     "goals": 5
+    }
+   },
+   "timeouts": {
+    "home": [
+     "11'57''",
+     "44'48''",
+     "57'22''"
+    ],
+    "away": [
+     "53'23''"
+    ]
+   },
+   "players": {
+    "home": [
+     {
+      "id": "545095",
+      "number": 10,
+      "name": "Milosavljevic",
+      "goals": 3,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "538066",
+      "number": 17,
+      "name": "Jezic",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "637377",
+      "number": 8,
+      "name": "Kosovac",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "566498",
+      "number": 88,
+      "name": "Prkacin",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "637376",
+      "number": 25,
+      "name": "Strugar",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "599720",
+      "number": 7,
+      "name": "Birtic",
+      "goals": 1,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "599730",
+      "number": 26,
+      "name": "Brkic",
+      "goals": 1,
+      "twoMin": 2,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "553774",
+      "number": 18,
+      "name": "Posavec",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "571700",
+      "number": 62,
+      "name": "Sablic",
+      "goals": 1,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "553755",
+      "number": 1,
+      "name": "Bešen",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "635524",
+      "number": 34,
+      "name": "Fratnik",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": true
+     },
+     {
+      "id": "538055",
+      "number": 12,
+      "name": "Kapitanovic",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "553758",
+      "number": 13,
+      "name": "Posavec",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "547469",
+      "number": 6,
+      "name": "Šenvald",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "558866",
+      "number": 28,
+      "name": "Šimara",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "637387",
+      "number": 5,
+      "name": "Zrilic",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     }
+    ],
+    "away": [
+     {
+      "id": "577430",
+      "number": 7,
+      "name": "Bouktit",
+      "goals": 5,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "569739",
+      "number": 29,
+      "name": "Ondono",
+      "goals": 4,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "553282",
+      "number": 3,
+      "name": "Toublanc-Nicolas",
+      "goals": 4,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "571064",
+      "number": 28,
+      "name": "Granier",
+      "goals": 2,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "547467",
+      "number": 22,
+      "name": "Horacek",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "545189",
+      "number": 20,
+      "name": "Schneider",
+      "goals": 2,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "637404",
+      "number": 14,
+      "name": "Dury",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "578294",
+      "number": 34,
+      "name": "Grandveau",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "598918",
+      "number": 5,
+      "name": "Mairot",
+      "goals": 1,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "538172",
+      "number": 10,
+      "name": "Zaadi Deuna",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "538184",
+      "number": 1,
+      "name": "Glauser",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "560568",
+      "number": 23,
+      "name": "Lassource",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "558582",
+      "number": 2,
+      "name": "Nocandy",
+      "goals": 0,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "530624",
+      "number": 27,
+      "name": "Nze Minko",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "558190",
+      "number": 99,
+      "name": "Sako",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "553980",
+      "number": 6,
+      "name": "Valentini",
+      "goals": 0,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     }
+    ]
+   },
    "url": "https://history.eurohandball.com/ech/women/2026/match/1/059/Croatia+-+France",
    "reportUrl": null
   },
@@ -20140,6 +20454,15 @@
   },
   {
    "rank": 8,
+   "id": "577430",
+   "lastName": "Bouktit",
+   "firstName": "Sarah",
+   "code": "FRA",
+   "team": "France",
+   "goals": 33
+  },
+  {
+   "rank": 8,
    "id": "562045",
    "lastName": "Kuczora",
    "firstName": "Csenge",
@@ -20157,7 +20480,7 @@
    "goals": 33
   },
   {
-   "rank": 10,
+   "rank": 11,
    "id": "553090",
    "lastName": "Ostase",
    "firstName": "Lorena Gabriela",
@@ -20166,7 +20489,7 @@
    "goals": 32
   },
   {
-   "rank": 11,
+   "rank": 12,
    "id": "562150",
    "lastName": "Šošo",
    "firstName": "Matea",
@@ -20175,7 +20498,7 @@
    "goals": 31
   },
   {
-   "rank": 11,
+   "rank": 12,
    "id": "553118",
    "lastName": "Stanko",
    "firstName": "Tjaša",
@@ -20184,7 +20507,16 @@
    "goals": 31
   },
   {
-   "rank": 11,
+   "rank": 12,
+   "id": "553282",
+   "lastName": "Toublanc-Nicolas",
+   "firstName": "Alicia",
+   "code": "FRA",
+   "team": "France",
+   "goals": 31
+  },
+  {
+   "rank": 12,
    "id": "545354",
    "lastName": "Mugosa",
    "firstName": "Dijana",
@@ -20193,7 +20525,7 @@
    "goals": 31
   },
   {
-   "rank": 14,
+   "rank": 16,
    "id": "571703",
    "lastName": "Barišic",
    "firstName": "Tina",
@@ -20202,7 +20534,7 @@
    "goals": 30
   },
   {
-   "rank": 14,
+   "rank": 16,
    "id": "576323",
    "lastName": "Reichert",
    "firstName": "Johanna",
@@ -20211,7 +20543,7 @@
    "goals": 30
   },
   {
-   "rank": 16,
+   "rank": 18,
    "id": "571123",
    "lastName": "Lerby",
    "firstName": "Clara",
@@ -20220,7 +20552,7 @@
    "goals": 29
   },
   {
-   "rank": 16,
+   "rank": 18,
    "id": "538275",
    "lastName": "Malestein",
    "firstName": "Antje Angela",
@@ -20229,7 +20561,7 @@
    "goals": 29
   },
   {
-   "rank": 18,
+   "rank": 20,
    "id": "554209",
    "lastName": "Balsam",
    "firstName": "Magda Natalia",
@@ -20238,16 +20570,7 @@
    "goals": 28
   },
   {
-   "rank": 18,
-   "id": "577430",
-   "lastName": "Bouktit",
-   "firstName": "Sarah",
-   "code": "FRA",
-   "team": "France",
-   "goals": 28
-  },
-  {
-   "rank": 18,
+   "rank": 20,
    "id": "627327",
    "lastName": "Scaglione",
    "firstName": "Julie Mathiesen",
@@ -20256,21 +20579,12 @@
    "goals": 28
   },
   {
-   "rank": 21,
+   "rank": 22,
    "id": "577778",
    "lastName": "Axnér",
    "firstName": "Tyra",
    "code": "SWE",
    "team": "Sweden",
-   "goals": 27
-  },
-  {
-   "rank": 21,
-   "id": "553282",
-   "lastName": "Toublanc-Nicolas",
-   "firstName": "Alicia",
-   "code": "FRA",
-   "team": "France",
    "goals": 27
   },
   {
@@ -20401,6 +20715,15 @@
   },
   {
    "rank": 34,
+   "id": "637377",
+   "lastName": "Kosovac",
+   "firstName": "Kala",
+   "code": "CRO",
+   "team": "Croatia",
+   "goals": 21
+  },
+  {
+   "rank": 34,
    "id": "569137",
    "lastName": "van der Vliet",
    "firstName": "Nikita",
@@ -20418,7 +20741,7 @@
    "goals": 21
   },
   {
-   "rank": 39,
+   "rank": 40,
    "id": "637289",
    "lastName": "Boiciuc",
    "firstName": "Alisia Lorena",
@@ -20427,7 +20750,7 @@
    "goals": 20
   },
   {
-   "rank": 39,
+   "rank": 40,
    "id": "554737",
    "lastName": "Lindqvist",
    "firstName": "Emma",
@@ -20436,7 +20759,16 @@
    "goals": 20
   },
   {
-   "rank": 41,
+   "rank": 42,
+   "id": "599720",
+   "lastName": "Birtic",
+   "firstName": "Klara",
+   "code": "CRO",
+   "team": "Croatia",
+   "goals": 19
+  },
+  {
+   "rank": 42,
    "id": "562106",
    "lastName": "Brnovic",
    "firstName": "Tatjana",
@@ -20445,7 +20777,7 @@
    "goals": 19
   },
   {
-   "rank": 41,
+   "rank": 42,
    "id": "545375",
    "lastName": "Dulfer",
    "firstName": "Kelly",
@@ -20454,16 +20786,16 @@
    "goals": 19
   },
   {
-   "rank": 41,
-   "id": "637377",
-   "lastName": "Kosovac",
-   "firstName": "Kala",
-   "code": "CRO",
-   "team": "Croatia",
+   "rank": 42,
+   "id": "571064",
+   "lastName": "Granier",
+   "firstName": "Lucie",
+   "code": "FRA",
+   "team": "France",
    "goals": 19
   },
   {
-   "rank": 41,
+   "rank": 42,
    "id": "551379",
    "lastName": "Ristovska",
    "firstName": "Sara",
@@ -20472,7 +20804,7 @@
    "goals": 19
   },
   {
-   "rank": 45,
+   "rank": 47,
    "id": "553653",
    "lastName": "Andritsou",
    "firstName": "Olympia",
@@ -20481,16 +20813,16 @@
    "goals": 18
   },
   {
-   "rank": 45,
-   "id": "599720",
-   "lastName": "Birtic",
-   "firstName": "Klara",
-   "code": "CRO",
-   "team": "Croatia",
+   "rank": 47,
+   "id": "578294",
+   "lastName": "Grandveau",
+   "firstName": "Léna",
+   "code": "FRA",
+   "team": "France",
    "goals": 18
   },
   {
-   "rank": 45,
+   "rank": 47,
    "id": "568879",
    "lastName": "Lancz",
    "firstName": "Barbora",
@@ -20499,34 +20831,58 @@
    "goals": 18
   },
   {
-   "rank": 45,
+   "rank": 47,
    "id": "563338",
    "lastName": "Lott",
    "firstName": "Annika",
    "code": "GER",
    "team": "Germany",
    "goals": 18
-  },
-  {
-   "rank": 49,
-   "id": "578294",
-   "lastName": "Grandveau",
-   "firstName": "Léna",
-   "code": "FRA",
-   "team": "France",
-   "goals": 17
-  },
-  {
-   "rank": 49,
-   "id": "571064",
-   "lastName": "Granier",
-   "firstName": "Lucie",
-   "code": "FRA",
-   "team": "France",
-   "goals": 17
   }
  ],
  "news": [
+  {
+   "title": "Live blog: Germany remain undefeated; France complete semi-finals line-up",
+   "link": "https://www.eurohandball.com/article/051441/Live+blog%3a+Germany+remain+undefeated%3b+France+complete+semi-finals+line-up",
+   "description": "Live coverage of the last day of the Women’s EHF EURO 2026 main round, with France, the Netherlands and Sweden eyeing final weekend seats",
+   "date": "2026-12-16T16:50:00.000Z"
+  },
+  {
+   "title": "France end main round with vital victory over Croatia",
+   "link": "https://www.eurohandball.com/article/051442/France+end+main+round+with+vital+victory+over+Croatia",
+   "description": "France’s hopes of the EHF EURO semi-finals remain alive after a win against Croatia",
+   "date": "2026-12-16T16:15:00.000Z"
+  },
+  {
+   "title": "Women's EHF EURO 2026 post-match flash quotes: 16 December",
+   "link": "https://www.eurohandball.com/article/051443/Women%27s+EHF+EURO+2026+post-match+flash+quotes%3a+16+December",
+   "description": "Comments from players and coaches after main round group II matches at the Women's EHF EURO 2026",
+   "date": "2026-12-16T16:00:00.000Z"
+  },
+  {
+   "title": "Draw procedure for Women's EHF EURO 2028 Qualifiers phase 1 confirmed",
+   "link": "https://www.eurohandball.com/article/051440/Draw+procedure+for+Women%27s+EHF+EURO+2028+Qualifiers+phase+1+confirmed",
+   "description": "The draw procedure for the Women's EHF EURO 2028 Qualifiers phase 1 has been announced, ahead of the draw on 19 December",
+   "date": "2026-12-16T10:30:00.000Z"
+  },
+  {
+   "title": "Ten Holte's 'orange wall' faces familiar foes in semi-final hunt",
+   "link": "https://www.eurohandball.com/article/051439/Ten+Holte%27s+%27orange+wall%27+faces+familiar+foes+in+semi-final+hunt",
+   "description": "Yara ten Holte reflects on German connections as the Netherlands face Germany in the Women’s EHF EURO 2026 semi-final race",
+   "date": "2026-12-16T10:20:00.000Z"
+  },
+  {
+   "title": "What teams in group II need to make the final weekend",
+   "link": "https://www.eurohandball.com/article/051438/What+teams+in+group+II+need+to+make+the+final+weekend",
+   "description": "Find out how either of Hungary or Montenegro can join Norway in the Women's EHF EURO 2026 semi-finals",
+   "date": "2026-12-16T08:45:00.000Z"
+  },
+  {
+   "title": "Women's EHF EURO 2026 morning briefing: Wednesday 16 December",
+   "link": "https://www.eurohandball.com/article/051436/Women%27s+EHF+EURO+2026+morning+briefing%3a+Wednesday+16+December",
+   "description": "Get ready for the last day of main round action at the Women's EHF EURO 2026 with the morning briefing, featuring key facts and stats before the matches",
+   "date": "2026-12-16T08:00:00.000Z"
+  },
   {
    "title": "Summary: Germany, Hungary joined Norway in semi-finals line-up",
    "link": "https://www.eurohandball.com/article/051428/Summary%3a+Germany%2c+Hungary+joined+Norway+in+semi-finals+line-up",
@@ -20634,48 +20990,6 @@
    "link": "https://www.eurohandball.com/article/051413/Women%27s+EHF+EURO+2026+morning+briefing%3a+Monday+14+December",
    "description": "Get ready for the third day of main round action at the Women's EHF EURO 2026 in Cluj-Napoca with the morning briefing, featuring key facts and stats before the matches",
    "date": "2026-12-14T08:30:00.000Z"
-  },
-  {
-   "title": "Summary: Germany stay perfect, Netherlands win, Croatia tie Poland",
-   "link": "https://www.eurohandball.com/article/051408/Summary%3a+Germany+stay+perfect%2c+Netherlands+win%2c+Croatia+tie+Poland",
-   "description": "It's Sunday at the Women's EHF EURO 2026, and Germany vs France headlines round 2 of the main round in Katowice",
-   "date": "2026-12-13T21:15:00.000Z"
-  },
-  {
-   "title": "Netherlands find a way past Sweden to keep hopes alive",
-   "link": "https://www.eurohandball.com/article/051412/Netherlands+find+a+way+past+Sweden+to+keep+hopes+alive",
-   "description": "The Netherlands bounced back after a heavy defeat and grabbed a convincing win against Sweden in the Women's EHF EURO 2026 main round",
-   "date": "2026-12-13T21:14:00.000Z"
-  },
-  {
-   "title": "Germany edge France in clash of unbeaten sides",
-   "link": "https://www.eurohandball.com/article/051411/Germany+edge+France+in+clash+of+unbeaten+sides",
-   "description": "Germany get the better of their neighbours in a rematch of the 2025 IHF World Championship semi-final, taking their Women's EHF EURO 2026 main round tally to six points",
-   "date": "2026-12-13T18:45:00.000Z"
-  },
-  {
-   "title": "Women's EHF EURO 2026 post-match flash quotes: 13 December",
-   "link": "https://www.eurohandball.com/article/051410/Women%27s+EHF+EURO+2026+post-match+flash+quotes%3a+13+December",
-   "description": "Comments from players and coaches after main round group II matches at the Women's EHF EURO 2026 on Sunday",
-   "date": "2026-12-13T16:35:00.000Z"
-  },
-  {
-   "title": "Croatia and Poland share the points in a thrilling draw",
-   "link": "https://www.eurohandball.com/article/051409/Croatia+and+Poland+share+the+points+in+a+thrilling+draw",
-   "description": "It was a roller-coaster ride in Katowice, as Croatia and Poland traded leads before settling for a draw in group II of the Women's EHF EURO 2026 main round",
-   "date": "2026-12-13T16:30:00.000Z"
-  },
-  {
-   "title": "Seven standout players at the Women’s EHF EURO 2026 so far",
-   "link": "https://www.eurohandball.com/article/051407/Seven+standout+players+at+the+Women%e2%80%99s+EHF+EURO+2026+so+far",
-   "description": "From Denmark and Norway to Germany and France — find out which handball players have caught our eye at the Women’s EHF EURO 2026 so far",
-   "date": "2026-12-13T10:30:00.000Z"
-  },
-  {
-   "title": "Montenegro, Denmark and Hungary chase crucial points in group I",
-   "link": "https://www.eurohandball.com/article/051406/Montenegro%2c+Denmark+and+Hungary+chase+crucial+points+in+group+I",
-   "description": "Semi-final race heats up in group I of the Women's EHF EURO 2026 main round, as Hungary and Denmark clash, while Norway aim to keep the top spot",
-   "date": "2026-12-13T10:00:00.000Z"
   }
  ]
 }
