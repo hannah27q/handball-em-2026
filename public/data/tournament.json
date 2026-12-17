@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T18:44:04.127Z",
+ "updatedAt": "2026-12-17T00:39:01.485Z",
  "source": "https://history.eurohandball.com/ech/women/2026/",
  "teams": {
   "Montenegro": {
@@ -564,14 +564,14 @@
      "rank": 1,
      "code": "GER",
      "name": "Germany",
-     "points": 8,
-     "diff": 37,
-     "goalsFor": 126,
-     "goalsAgainst": 89,
+     "points": 10,
+     "diff": 39,
+     "goalsFor": 157,
+     "goalsAgainst": 118,
      "lost": 0,
      "drawn": 0,
-     "won": 4,
-     "played": 4
+     "won": 5,
+     "played": 5
     },
     {
      "rank": 2,
@@ -591,39 +591,39 @@
      "code": "NED",
      "name": "Netherlands",
      "points": 6,
-     "diff": 19,
-     "goalsFor": 133,
-     "goalsAgainst": 114,
-     "lost": 1,
+     "diff": 17,
+     "goalsFor": 162,
+     "goalsAgainst": 145,
+     "lost": 2,
      "drawn": 0,
      "won": 3,
-     "played": 4
+     "played": 5
     },
     {
      "rank": 4,
      "code": "SWE",
      "name": "Sweden",
-     "points": 3,
-     "diff": -6,
-     "goalsFor": 99,
-     "goalsAgainst": 105,
+     "points": 5,
+     "diff": 4,
+     "goalsFor": 129,
+     "goalsAgainst": 125,
      "lost": 2,
      "drawn": 1,
-     "won": 1,
-     "played": 4
+     "won": 2,
+     "played": 5
     },
     {
      "rank": 5,
      "code": "POL",
      "name": "Poland",
      "points": 1,
-     "diff": -33,
-     "goalsFor": 94,
-     "goalsAgainst": 127,
-     "lost": 3,
+     "diff": -43,
+     "goalsFor": 114,
+     "goalsAgainst": 157,
+     "lost": 4,
      "drawn": 1,
      "won": 0,
-     "played": 4
+     "played": 5
     },
     {
      "rank": 6,
@@ -20235,17 +20235,333 @@
    "kickoff": "2026-12-16T17:00:00.000Z",
    "home": "Netherlands",
    "away": "Germany",
-   "homeScore": null,
-   "awayScore": null,
-   "halftime": null,
-   "played": false,
+   "homeScore": 29,
+   "awayScore": 31,
+   "halftime": [
+    16,
+    14
+   ],
+   "played": true,
    "venue": "Spodek Arena",
    "city": "Katowice",
    "country": "POL",
-   "spectators": null,
-   "sevenM": null,
-   "timeouts": null,
-   "players": null,
+   "spectators": 1075,
+   "sevenM": {
+    "home": {
+     "attempts": 2,
+     "goals": 1
+    },
+    "away": {
+     "attempts": 3,
+     "goals": 0
+    }
+   },
+   "timeouts": {
+    "home": [
+     "29'39''",
+     "43'00''",
+     "56'23''"
+    ],
+    "away": [
+     "22'32''",
+     "53'07''",
+     "58'08''"
+    ]
+   },
+   "players": {
+    "home": [
+     {
+      "id": "562216",
+      "number": 12,
+      "name": "van Wetering",
+      "goals": 9,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "635558",
+      "number": 24,
+      "name": "Maarschalkeweerd",
+      "goals": 4,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "543874",
+      "number": 20,
+      "name": "Smits",
+      "goals": 3,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "569137",
+      "number": 44,
+      "name": "van der Vliet",
+      "goals": 3,
+      "twoMin": 3,
+      "yellow": false,
+      "red": true
+     },
+     {
+      "id": "545375",
+      "number": 18,
+      "name": "Dulfer",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "562207",
+      "number": 48,
+      "name": "Housheer",
+      "goals": 2,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "545373",
+      "number": 31,
+      "name": "Vollebregt",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "562205",
+      "number": 19,
+      "name": "Freriks",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "538275",
+      "number": 26,
+      "name": "Malestein",
+      "goals": 1,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "559501",
+      "number": 38,
+      "name": "Ten Holte",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "571839",
+      "number": 10,
+      "name": "Ternede",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "553488",
+      "number": 30,
+      "name": "Duijndam",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "582562",
+      "number": 45,
+      "name": "Jaspers",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "705795",
+      "number": 35,
+      "name": "Kwakman",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "635555",
+      "number": 4,
+      "name": "Van Maurik",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "635559",
+      "number": 23,
+      "name": "van Vliet",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     }
+    ],
+    "away": [
+     {
+      "id": "563338",
+      "number": 23,
+      "name": "Lott",
+      "goals": 12,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "598934",
+      "number": 9,
+      "name": "Antl",
+      "goals": 4,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "524986",
+      "number": 29,
+      "name": "Döll",
+      "goals": 3,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "631568",
+      "number": 8,
+      "name": "Engel",
+      "goals": 3,
+      "twoMin": 2,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "685449",
+      "number": 5,
+      "name": "Njinkeu",
+      "goals": 2,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "610945",
+      "number": 14,
+      "name": "Steffen",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "551033",
+      "number": 20,
+      "name": "Vogel",
+      "goals": 2,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "562387",
+      "number": 30,
+      "name": "Behrend",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "574732",
+      "number": 31,
+      "name": "Hauf",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "571814",
+      "number": 10,
+      "name": "Thomaier",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "559634",
+      "number": 42,
+      "name": "Filter",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "562381",
+      "number": 4,
+      "name": "Grijseels",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "637715",
+      "number": 19,
+      "name": "Kühne",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "637723",
+      "number": 77,
+      "name": "Leuchter",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "659806",
+      "number": 18,
+      "name": "Petzold",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "562074",
+      "number": 24,
+      "name": "Wachter",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     }
+    ]
+   },
    "url": "https://history.eurohandball.com/ech/women/2026/match/1/058/Netherlands+-+Germany",
    "reportUrl": null
   },
@@ -20258,64 +20574,333 @@
    "kickoff": "2026-12-16T19:30:00.000Z",
    "home": "Poland",
    "away": "Sweden",
-   "homeScore": null,
-   "awayScore": null,
-   "halftime": null,
-   "played": false,
+   "homeScore": 20,
+   "awayScore": 30,
+   "halftime": [
+    13,
+    16
+   ],
+   "played": true,
    "venue": "Spodek Arena",
    "city": "Katowice",
    "country": "POL",
-   "spectators": null,
-   "sevenM": null,
-   "timeouts": null,
-   "players": null,
+   "spectators": 1685,
+   "sevenM": {
+    "home": {
+     "attempts": 6,
+     "goals": 5
+    },
+    "away": {
+     "attempts": 5,
+     "goals": 5
+    }
+   },
+   "timeouts": {
+    "home": [
+     "09'14''",
+     "39'17''",
+     "48'03''"
+    ],
+    "away": [
+     "26'11''",
+     "52'56''"
+    ]
+   },
+   "players": {
+    "home": [
+     {
+      "id": "545427",
+      "number": 49,
+      "name": "Kochaniak",
+      "goals": 5,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "554209",
+      "number": 31,
+      "name": "Balsam",
+      "goals": 4,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "545426",
+      "number": 8,
+      "name": "Kobylinska",
+      "goals": 4,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "562286",
+      "number": 78,
+      "name": "Uscinowicz",
+      "goals": 3,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "562405",
+      "number": 27,
+      "name": "Drazyk",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "542381",
+      "number": 5,
+      "name": "Gadzina",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "558587",
+      "number": 71,
+      "name": "Górna",
+      "goals": 1,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "562289",
+      "number": 28,
+      "name": "Wieckowska",
+      "goals": 1,
+      "twoMin": 2,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "573240",
+      "number": 29,
+      "name": "Cygan",
+      "goals": 0,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "554227",
+      "number": 97,
+      "name": "Legowska",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "545440",
+      "number": 40,
+      "name": "Michalak",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "546225",
+      "number": 6,
+      "name": "Noga",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "573246",
+      "number": 4,
+      "name": "Olek",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "545830",
+      "number": 16,
+      "name": "Placzek",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "573250",
+      "number": 26,
+      "name": "Wdowiak",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "657216",
+      "number": 44,
+      "name": "Zimnicka",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     }
+    ],
+    "away": [
+     {
+      "id": "572004",
+      "number": 17,
+      "name": "Dano",
+      "goals": 5,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "577778",
+      "number": 11,
+      "name": "Axnér",
+      "goals": 4,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "564720",
+      "number": 38,
+      "name": "Hansson",
+      "goals": 4,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "599921",
+      "number": 55,
+      "name": "Petersson Bergsten",
+      "goals": 4,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "571123",
+      "number": 2,
+      "name": "Lerby",
+      "goals": 3,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "554737",
+      "number": 23,
+      "name": "Lindqvist",
+      "goals": 3,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "545617",
+      "number": 42,
+      "name": "Carlson",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "577787",
+      "number": 3,
+      "name": "Koppang",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "558610",
+      "number": 10,
+      "name": "Lundström",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "598999",
+      "number": 77,
+      "name": "Wahlström",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "535906",
+      "number": 1,
+      "name": "Bundsen",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "609567",
+      "number": 21,
+      "name": "Eriksson",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "561973",
+      "number": 49,
+      "name": "Löfqvist",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "577802",
+      "number": 52,
+      "name": "Mumbongo",
+      "goals": 0,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "608420",
+      "number": 43,
+      "name": "Olsson",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "657357",
+      "number": 14,
+      "name": "Rydén",
+      "goals": 0,
+      "twoMin": 2,
+      "yellow": false,
+      "red": false
+     }
+    ]
+   },
    "url": "https://history.eurohandball.com/ech/women/2026/match/1/060/Poland+-+Sweden",
-   "reportUrl": null
-  },
-  {
-   "no": 61,
-   "phase": "semi",
-   "group": null,
-   "date": "2026-12-18",
-   "localTime": null,
-   "kickoff": null,
-   "home": "Norway",
-   "away": "MR 2. II",
-   "homeScore": null,
-   "awayScore": null,
-   "halftime": null,
-   "played": false,
-   "venue": "Spodek Arena",
-   "city": "Katowice",
-   "country": "POL",
-   "spectators": null,
-   "sevenM": null,
-   "timeouts": null,
-   "players": null,
-   "url": "https://history.eurohandball.com/ech/women/2026/match/1/061/Norway+-+MR+2.+II",
-   "reportUrl": null
-  },
-  {
-   "no": 62,
-   "phase": "semi",
-   "group": null,
-   "date": "2026-12-18",
-   "localTime": null,
-   "kickoff": null,
-   "home": "Hungary",
-   "away": "MR 1. II",
-   "homeScore": null,
-   "awayScore": null,
-   "halftime": null,
-   "played": false,
-   "venue": "Spodek Arena",
-   "city": "Katowice",
-   "country": "POL",
-   "spectators": null,
-   "sevenM": null,
-   "timeouts": null,
-   "players": null,
-   "url": "https://history.eurohandball.com/ech/women/2026/match/1/062/Hungary+-+MR+1.+II",
    "reportUrl": null
   },
   {
@@ -20326,7 +20911,7 @@
    "localTime": "15:00",
    "kickoff": "2026-12-18T14:00:00.000Z",
    "home": "Denmark",
-   "away": "MR 3. II",
+   "away": "Netherlands",
    "homeScore": null,
    "awayScore": null,
    "halftime": null,
@@ -20338,7 +20923,53 @@
    "sevenM": null,
    "timeouts": null,
    "players": null,
-   "url": "https://history.eurohandball.com/ech/women/2026/match/1/063/Denmark+-+MR+3.+II",
+   "url": "https://history.eurohandball.com/ech/women/2026/match/1/063/Denmark+-+Netherlands",
+   "reportUrl": null
+  },
+  {
+   "no": 62,
+   "phase": "semi",
+   "group": null,
+   "date": "2026-12-18",
+   "localTime": "17:45",
+   "kickoff": "2026-12-18T16:45:00.000Z",
+   "home": "Hungary",
+   "away": "Germany",
+   "homeScore": null,
+   "awayScore": null,
+   "halftime": null,
+   "played": false,
+   "venue": "Spodek Arena",
+   "city": "Katowice",
+   "country": "POL",
+   "spectators": null,
+   "sevenM": null,
+   "timeouts": null,
+   "players": null,
+   "url": "https://history.eurohandball.com/ech/women/2026/match/1/062/Hungary+-+Germany",
+   "reportUrl": null
+  },
+  {
+   "no": 61,
+   "phase": "semi",
+   "group": null,
+   "date": "2026-12-18",
+   "localTime": "20:30",
+   "kickoff": "2026-12-18T19:30:00.000Z",
+   "home": "Norway",
+   "away": "France",
+   "homeScore": null,
+   "awayScore": null,
+   "halftime": null,
+   "played": false,
+   "venue": "Spodek Arena",
+   "city": "Katowice",
+   "country": "POL",
+   "spectators": null,
+   "sevenM": null,
+   "timeouts": null,
+   "players": null,
+   "url": "https://history.eurohandball.com/ech/women/2026/match/1/061/Norway+-+France",
    "reportUrl": null
   },
   {
@@ -20426,7 +21057,16 @@
    "goals": 42
   },
   {
-   "rank": 5,
+   "rank": 4,
+   "id": "562216",
+   "lastName": "van Wetering",
+   "firstName": "Bo",
+   "code": "NED",
+   "team": "Netherlands",
+   "goals": 42
+  },
+  {
+   "rank": 6,
    "id": "571113",
    "lastName": "Vamos",
    "firstName": "Petra",
@@ -20435,7 +21075,7 @@
    "goals": 40
   },
   {
-   "rank": 6,
+   "rank": 7,
    "id": "562053",
    "lastName": "Klujber",
    "firstName": "Katrin Gitta",
@@ -20444,7 +21084,7 @@
    "goals": 36
   },
   {
-   "rank": 7,
+   "rank": 8,
    "id": "536201",
    "lastName": "Jensen Østergaard",
    "firstName": "Trine",
@@ -20453,7 +21093,7 @@
    "goals": 34
   },
   {
-   "rank": 8,
+   "rank": 9,
    "id": "577430",
    "lastName": "Bouktit",
    "firstName": "Sarah",
@@ -20462,7 +21102,7 @@
    "goals": 33
   },
   {
-   "rank": 8,
+   "rank": 9,
    "id": "562045",
    "lastName": "Kuczora",
    "firstName": "Csenge",
@@ -20471,13 +21111,22 @@
    "goals": 33
   },
   {
-   "rank": 8,
-   "id": "562216",
-   "lastName": "van Wetering",
-   "firstName": "Bo",
-   "code": "NED",
-   "team": "Netherlands",
-   "goals": 33
+   "rank": 11,
+   "id": "554209",
+   "lastName": "Balsam",
+   "firstName": "Magda Natalia",
+   "code": "POL",
+   "team": "Poland",
+   "goals": 32
+  },
+  {
+   "rank": 11,
+   "id": "571123",
+   "lastName": "Lerby",
+   "firstName": "Clara",
+   "code": "SWE",
+   "team": "Sweden",
+   "goals": 32
   },
   {
    "rank": 11,
@@ -20489,7 +21138,16 @@
    "goals": 32
   },
   {
-   "rank": 12,
+   "rank": 14,
+   "id": "577778",
+   "lastName": "Axnér",
+   "firstName": "Tyra",
+   "code": "SWE",
+   "team": "Sweden",
+   "goals": 31
+  },
+  {
+   "rank": 14,
    "id": "562150",
    "lastName": "Šošo",
    "firstName": "Matea",
@@ -20498,7 +21156,7 @@
    "goals": 31
   },
   {
-   "rank": 12,
+   "rank": 14,
    "id": "553118",
    "lastName": "Stanko",
    "firstName": "Tjaša",
@@ -20507,7 +21165,7 @@
    "goals": 31
   },
   {
-   "rank": 12,
+   "rank": 14,
    "id": "553282",
    "lastName": "Toublanc-Nicolas",
    "firstName": "Alicia",
@@ -20516,7 +21174,7 @@
    "goals": 31
   },
   {
-   "rank": 12,
+   "rank": 14,
    "id": "545354",
    "lastName": "Mugosa",
    "firstName": "Dijana",
@@ -20525,7 +21183,7 @@
    "goals": 31
   },
   {
-   "rank": 16,
+   "rank": 19,
    "id": "571703",
    "lastName": "Barišic",
    "firstName": "Tina",
@@ -20534,7 +21192,25 @@
    "goals": 30
   },
   {
-   "rank": 16,
+   "rank": 19,
+   "id": "563338",
+   "lastName": "Lott",
+   "firstName": "Annika",
+   "code": "GER",
+   "team": "Germany",
+   "goals": 30
+  },
+  {
+   "rank": 19,
+   "id": "538275",
+   "lastName": "Malestein",
+   "firstName": "Antje Angela",
+   "code": "NED",
+   "team": "Netherlands",
+   "goals": 30
+  },
+  {
+   "rank": 19,
    "id": "576323",
    "lastName": "Reichert",
    "firstName": "Johanna",
@@ -20543,34 +21219,7 @@
    "goals": 30
   },
   {
-   "rank": 18,
-   "id": "571123",
-   "lastName": "Lerby",
-   "firstName": "Clara",
-   "code": "SWE",
-   "team": "Sweden",
-   "goals": 29
-  },
-  {
-   "rank": 18,
-   "id": "538275",
-   "lastName": "Malestein",
-   "firstName": "Antje Angela",
-   "code": "NED",
-   "team": "Netherlands",
-   "goals": 29
-  },
-  {
-   "rank": 20,
-   "id": "554209",
-   "lastName": "Balsam",
-   "firstName": "Magda Natalia",
-   "code": "POL",
-   "team": "Poland",
-   "goals": 28
-  },
-  {
-   "rank": 20,
+   "rank": 23,
    "id": "627327",
    "lastName": "Scaglione",
    "firstName": "Julie Mathiesen",
@@ -20579,16 +21228,25 @@
    "goals": 28
   },
   {
-   "rank": 22,
-   "id": "577778",
-   "lastName": "Axnér",
-   "firstName": "Tyra",
-   "code": "SWE",
-   "team": "Sweden",
+   "rank": 24,
+   "id": "562207",
+   "lastName": "Housheer",
+   "firstName": "Dione",
+   "code": "NED",
+   "team": "Netherlands",
    "goals": 27
   },
   {
-   "rank": 23,
+   "rank": 24,
+   "id": "545426",
+   "lastName": "Kobylinska",
+   "firstName": "Monika",
+   "code": "POL",
+   "team": "Poland",
+   "goals": 27
+  },
+  {
+   "rank": 26,
    "id": "570753",
    "lastName": "Rushfeldt Deila",
    "firstName": "Thale",
@@ -20597,7 +21255,7 @@
    "goals": 26
   },
   {
-   "rank": 24,
+   "rank": 27,
    "id": "560077",
    "lastName": "Dale",
    "firstName": "Kari Brattset",
@@ -20606,7 +21264,7 @@
    "goals": 25
   },
   {
-   "rank": 24,
+   "rank": 27,
    "id": "561992",
    "lastName": "Hagesø",
    "firstName": "Helena Elver",
@@ -20615,16 +21273,7 @@
    "goals": 25
   },
   {
-   "rank": 24,
-   "id": "562207",
-   "lastName": "Housheer",
-   "firstName": "Dione",
-   "code": "NED",
-   "team": "Netherlands",
-   "goals": 25
-  },
-  {
-   "rank": 24,
+   "rank": 27,
    "id": "637723",
    "lastName": "Leuchter",
    "firstName": "Viola Charlotte",
@@ -20633,7 +21282,7 @@
    "goals": 25
   },
   {
-   "rank": 24,
+   "rank": 27,
    "id": "553980",
    "lastName": "Valentini",
    "firstName": "Chloé",
@@ -20642,7 +21291,16 @@
    "goals": 25
   },
   {
-   "rank": 29,
+   "rank": 31,
+   "id": "524986",
+   "lastName": "Döll",
+   "firstName": "Antje",
+   "code": "GER",
+   "team": "Germany",
+   "goals": 24
+  },
+  {
+   "rank": 31,
    "id": "560456",
    "lastName": "Højlund",
    "firstName": "Mie Enggrob",
@@ -20651,16 +21309,25 @@
    "goals": 24
   },
   {
-   "rank": 30,
-   "id": "545426",
-   "lastName": "Kobylinska",
-   "firstName": "Monika",
-   "code": "POL",
-   "team": "Poland",
+   "rank": 31,
+   "id": "569137",
+   "lastName": "van der Vliet",
+   "firstName": "Nikita",
+   "code": "NED",
+   "team": "Netherlands",
+   "goals": 24
+  },
+  {
+   "rank": 34,
+   "id": "554737",
+   "lastName": "Lindqvist",
+   "firstName": "Emma",
+   "code": "SWE",
+   "team": "Sweden",
    "goals": 23
   },
   {
-   "rank": 31,
+   "rank": 35,
    "id": "567211",
    "lastName": "Godec",
    "firstName": "Ivana",
@@ -20669,7 +21336,7 @@
    "goals": 22
   },
   {
-   "rank": 31,
+   "rank": 35,
    "id": "553606",
    "lastName": "Hovden",
    "firstName": "Emilie Margrethe",
@@ -20678,7 +21345,16 @@
    "goals": 22
   },
   {
-   "rank": 31,
+   "rank": 35,
+   "id": "545427",
+   "lastName": "Kochaniak",
+   "firstName": "Karolina Marta",
+   "code": "POL",
+   "team": "Poland",
+   "goals": 22
+  },
+  {
+   "rank": 35,
    "id": "530482",
    "lastName": "Mørk",
    "firstName": "Nora",
@@ -20687,16 +21363,16 @@
    "goals": 22
   },
   {
-   "rank": 34,
-   "id": "524986",
-   "lastName": "Döll",
-   "firstName": "Antje",
-   "code": "GER",
-   "team": "Germany",
+   "rank": 39,
+   "id": "545375",
+   "lastName": "Dulfer",
+   "firstName": "Kelly",
+   "code": "NED",
+   "team": "Netherlands",
    "goals": 21
   },
   {
-   "rank": 34,
+   "rank": 39,
    "id": "546185",
    "lastName": "Jerábková",
    "firstName": "Markéta",
@@ -20705,7 +21381,7 @@
    "goals": 21
   },
   {
-   "rank": 34,
+   "rank": 39,
    "id": "561990",
    "lastName": "Jörgensen",
    "firstName": "Kristina",
@@ -20714,7 +21390,7 @@
    "goals": 21
   },
   {
-   "rank": 34,
+   "rank": 39,
    "id": "637377",
    "lastName": "Kosovac",
    "firstName": "Kala",
@@ -20723,16 +21399,7 @@
    "goals": 21
   },
   {
-   "rank": 34,
-   "id": "569137",
-   "lastName": "van der Vliet",
-   "firstName": "Nikita",
-   "code": "NED",
-   "team": "Netherlands",
-   "goals": 21
-  },
-  {
-   "rank": 34,
+   "rank": 39,
    "id": "545392",
    "lastName": "Venn",
    "firstName": "Kristin",
@@ -20741,7 +21408,7 @@
    "goals": 21
   },
   {
-   "rank": 40,
+   "rank": 44,
    "id": "637289",
    "lastName": "Boiciuc",
    "firstName": "Alisia Lorena",
@@ -20750,16 +21417,7 @@
    "goals": 20
   },
   {
-   "rank": 40,
-   "id": "554737",
-   "lastName": "Lindqvist",
-   "firstName": "Emma",
-   "code": "SWE",
-   "team": "Sweden",
-   "goals": 20
-  },
-  {
-   "rank": 42,
+   "rank": 45,
    "id": "599720",
    "lastName": "Birtic",
    "firstName": "Klara",
@@ -20768,7 +21426,7 @@
    "goals": 19
   },
   {
-   "rank": 42,
+   "rank": 45,
    "id": "562106",
    "lastName": "Brnovic",
    "firstName": "Tatjana",
@@ -20777,16 +21435,7 @@
    "goals": 19
   },
   {
-   "rank": 42,
-   "id": "545375",
-   "lastName": "Dulfer",
-   "firstName": "Kelly",
-   "code": "NED",
-   "team": "Netherlands",
-   "goals": 19
-  },
-  {
-   "rank": 42,
+   "rank": 45,
    "id": "571064",
    "lastName": "Granier",
    "firstName": "Lucie",
@@ -20795,7 +21444,16 @@
    "goals": 19
   },
   {
-   "rank": 42,
+   "rank": 45,
+   "id": "564720",
+   "lastName": "Hansson",
+   "firstName": "Elin",
+   "code": "SWE",
+   "team": "Sweden",
+   "goals": 19
+  },
+  {
+   "rank": 45,
    "id": "551379",
    "lastName": "Ristovska",
    "firstName": "Sara",
@@ -20804,48 +21462,27 @@
    "goals": 19
   },
   {
-   "rank": 47,
+   "rank": 50,
    "id": "553653",
    "lastName": "Andritsou",
    "firstName": "Olympia",
    "code": "GRE",
    "team": "Greece",
    "goals": 18
-  },
-  {
-   "rank": 47,
-   "id": "578294",
-   "lastName": "Grandveau",
-   "firstName": "Léna",
-   "code": "FRA",
-   "team": "France",
-   "goals": 18
-  },
-  {
-   "rank": 47,
-   "id": "568879",
-   "lastName": "Lancz",
-   "firstName": "Barbora",
-   "code": "SVK",
-   "team": "Slovakia",
-   "goals": 18
-  },
-  {
-   "rank": 47,
-   "id": "563338",
-   "lastName": "Lott",
-   "firstName": "Annika",
-   "code": "GER",
-   "team": "Germany",
-   "goals": 18
   }
  ],
  "news": [
   {
-   "title": "Live blog: Germany remain undefeated; France complete semi-finals line-up",
-   "link": "https://www.eurohandball.com/article/051441/Live+blog%3a+Germany+remain+undefeated%3b+France+complete+semi-finals+line-up",
-   "description": "Live coverage of the last day of the Women’s EHF EURO 2026 main round, with France, the Netherlands and Sweden eyeing final weekend seats",
-   "date": "2026-12-16T16:50:00.000Z"
+   "title": "Summary: France secure semi-final; Netherlands book fight for fifth place",
+   "link": "https://www.eurohandball.com/article/051441/Summary%3a+France+secure+semi-final%3b+Netherlands+book+fight+for+fifth+place",
+   "description": "Live coverage of the last day of the Women’s EHF EURO 2026 main round, with France and the Netherlands booking their seats for the final weekend",
+   "date": "2026-12-16T21:10:00.000Z"
+  },
+  {
+   "title": "Sweden say farewell to EHF EURO with victory",
+   "link": "https://www.eurohandball.com/article/051445/Sweden+say+farewell+to+EHF+EURO+with+victory",
+   "description": "The Scandinavians end Poland’s hopes of their first main round win and end the EHF EURO in style",
+   "date": "2026-12-16T21:05:00.000Z"
   },
   {
    "title": "France end main round with vital victory over Croatia",
@@ -20984,12 +21621,6 @@
    "link": "https://www.eurohandball.com/article/051416/Women%27s+EHF+EURO+2026+flash+quotes%3a+14+December",
    "description": "Comments from players and coaches at media calls ahead of the Women's EHF EURO 2026 main round",
    "date": "2026-12-14T09:15:00.000Z"
-  },
-  {
-   "title": "Women's EHF EURO 2026 morning briefing: Monday 14 December",
-   "link": "https://www.eurohandball.com/article/051413/Women%27s+EHF+EURO+2026+morning+briefing%3a+Monday+14+December",
-   "description": "Get ready for the third day of main round action at the Women's EHF EURO 2026 in Cluj-Napoca with the morning briefing, featuring key facts and stats before the matches",
-   "date": "2026-12-14T08:30:00.000Z"
   }
  ]
 }
