@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T19:38:52.065Z",
+ "updatedAt": "2026-12-18T14:47:20.941Z",
  "source": "https://history.eurohandball.com/ech/women/2026/",
  "teams": {
   "Montenegro": {
@@ -72,15 +72,15 @@
    "code": "CRO",
    "de": "Kroatien"
   },
-  "Czechia": {
-   "name": "Czechia",
-   "code": "CZE",
-   "de": "Tschechien"
-  },
   "Austria": {
    "name": "Austria",
    "code": "AUT",
    "de": "Österreich"
+  },
+  "Czechia": {
+   "name": "Czechia",
+   "code": "CZE",
+   "de": "Tschechien"
   },
   "France": {
    "name": "France",
@@ -330,12 +330,12 @@
     },
     {
      "rank": 3,
-     "code": "CZE",
-     "name": "Czechia",
+     "code": "AUT",
+     "name": "Austria",
      "points": 2,
-     "diff": -20,
-     "goalsFor": 70,
-     "goalsAgainst": 90,
+     "diff": -1,
+     "goalsFor": 85,
+     "goalsAgainst": 86,
      "lost": 2,
      "drawn": 0,
      "won": 1,
@@ -343,12 +343,12 @@
     },
     {
      "rank": 4,
-     "code": "AUT",
-     "name": "Austria",
+     "code": "CZE",
+     "name": "Czechia",
      "points": 2,
-     "diff": -1,
-     "goalsFor": 85,
-     "goalsAgainst": 86,
+     "diff": -20,
+     "goalsFor": 70,
+     "goalsAgainst": 90,
      "lost": 2,
      "drawn": 0,
      "won": 1,
@@ -517,12 +517,12 @@
     },
     {
      "rank": 4,
-     "code": "ROU",
-     "name": "Romania",
+     "code": "MNE",
+     "name": "Montenegro",
      "points": 4,
-     "diff": -18,
-     "goalsFor": 136,
-     "goalsAgainst": 154,
+     "diff": -7,
+     "goalsFor": 141,
+     "goalsAgainst": 148,
      "lost": 3,
      "drawn": 0,
      "won": 2,
@@ -530,12 +530,12 @@
     },
     {
      "rank": 5,
-     "code": "MNE",
-     "name": "Montenegro",
+     "code": "ROU",
+     "name": "Romania",
      "points": 4,
-     "diff": -7,
-     "goalsFor": 141,
-     "goalsAgainst": 148,
+     "diff": -18,
+     "goalsFor": 136,
+     "goalsAgainst": 154,
      "lost": 3,
      "drawn": 0,
      "won": 2,
