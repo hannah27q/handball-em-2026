@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T19:35:48.565Z",
+ "updatedAt": "2026-12-18T23:07:24.966Z",
  "source": "https://history.eurohandball.com/ech/women/2026/",
  "teams": {
   "Montenegro": {
@@ -21588,17 +21588,333 @@
    "kickoff": "2026-12-18T19:30:00.000Z",
    "home": "Norway",
    "away": "France",
-   "homeScore": null,
-   "awayScore": null,
-   "halftime": null,
-   "played": false,
+   "homeScore": 32,
+   "awayScore": 33,
+   "halftime": [
+    15,
+    15
+   ],
+   "played": true,
    "venue": "Spodek Arena",
    "city": "Katowice",
    "country": "POL",
-   "spectators": null,
-   "sevenM": null,
-   "timeouts": null,
-   "players": null,
+   "spectators": 4437,
+   "sevenM": {
+    "home": {
+     "attempts": 6,
+     "goals": 6
+    },
+    "away": {
+     "attempts": 4,
+     "goals": 4
+    }
+   },
+   "timeouts": {
+    "home": [
+     "15'07''",
+     "38'11''",
+     "59'08''"
+    ],
+    "away": [
+     "20'23''",
+     "43'04''",
+     "58'17''"
+    ]
+   },
+   "players": {
+    "home": [
+     {
+      "id": "563361",
+      "number": 25,
+      "name": "Reistad",
+      "goals": 13,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "545392",
+      "number": 29,
+      "name": "Venn",
+      "goals": 6,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "560077",
+      "number": 13,
+      "name": "Dale",
+      "goals": 4,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "570753",
+      "number": 33,
+      "name": "Rushfeldt Deila",
+      "goals": 4,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "553606",
+      "number": 26,
+      "name": "Hovden",
+      "goals": 2,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "530482",
+      "number": 9,
+      "name": "Mørk",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "570754",
+      "number": 8,
+      "name": "Rushfeldt Deila",
+      "goals": 1,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "631685",
+      "number": 3,
+      "name": "Brandbu Andersen",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "546729",
+      "number": 14,
+      "name": "Breistøl",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "539576",
+      "number": 28,
+      "name": "Granlund",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "571863",
+      "number": 46,
+      "name": "Høgseth",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "571849",
+      "number": 17,
+      "name": "Høve",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "545397",
+      "number": 21,
+      "name": "Kristiansen Bakkerud",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "725975",
+      "number": 18,
+      "name": "Kruse",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "538297",
+      "number": 7,
+      "name": "Skogrand",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "530476",
+      "number": 12,
+      "name": "Solberg-Østhassel",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     }
+    ],
+    "away": [
+     {
+      "id": "577430",
+      "number": 7,
+      "name": "Bouktit",
+      "goals": 7,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "538172",
+      "number": 10,
+      "name": "Zaadi Deuna",
+      "goals": 6,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "571064",
+      "number": 28,
+      "name": "Granier",
+      "goals": 5,
+      "twoMin": 1,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "553282",
+      "number": 3,
+      "name": "Toublanc-Nicolas",
+      "goals": 3,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "578294",
+      "number": 34,
+      "name": "Grandveau",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "545189",
+      "number": 20,
+      "name": "Schneider",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "553980",
+      "number": 6,
+      "name": "Valentini",
+      "goals": 2,
+      "twoMin": 0,
+      "yellow": false,
+      "red": true
+     },
+     {
+      "id": "547467",
+      "number": 22,
+      "name": "Horacek",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "560568",
+      "number": 23,
+      "name": "Lassource",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "598918",
+      "number": 5,
+      "name": "Mairot",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "558582",
+      "number": 2,
+      "name": "Nocandy",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "530624",
+      "number": 27,
+      "name": "Nze Minko",
+      "goals": 1,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "569739",
+      "number": 29,
+      "name": "Ondono",
+      "goals": 1,
+      "twoMin": 2,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "538184",
+      "number": 1,
+      "name": "Glauser",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "657519",
+      "number": 43,
+      "name": "Kingue",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     },
+     {
+      "id": "558190",
+      "number": 99,
+      "name": "Sako",
+      "goals": 0,
+      "twoMin": 0,
+      "yellow": false,
+      "red": false
+     }
+    ]
+   },
    "url": "https://history.eurohandball.com/ech/women/2026/match/1/061/Norway+-+France",
    "reportUrl": null
   },
@@ -21609,7 +21925,7 @@
    "date": "2026-12-20",
    "localTime": "15:15",
    "kickoff": "2026-12-20T14:15:00.000Z",
-   "home": "L.M61",
+   "home": "Norway",
    "away": "Hungary",
    "homeScore": null,
    "awayScore": null,
@@ -21622,7 +21938,7 @@
    "sevenM": null,
    "timeouts": null,
    "players": null,
-   "url": "https://history.eurohandball.com/ech/women/2026/match/1/064/L.M61+-+Hungary",
+   "url": "https://history.eurohandball.com/ech/women/2026/match/1/064/Norway+-+Hungary",
    "reportUrl": null
   },
   {
@@ -21632,7 +21948,7 @@
    "date": "2026-12-20",
    "localTime": "18:00",
    "kickoff": "2026-12-20T17:00:00.000Z",
-   "home": "W.M61",
+   "home": "France",
    "away": "Germany",
    "homeScore": null,
    "awayScore": null,
@@ -21645,7 +21961,7 @@
    "sevenM": null,
    "timeouts": null,
    "players": null,
-   "url": "https://history.eurohandball.com/ech/women/2026/match/1/065/W.M61+-+Germany",
+   "url": "https://history.eurohandball.com/ech/women/2026/match/1/065/France+-+Germany",
    "reportUrl": null
   }
  ],
@@ -21666,7 +21982,7 @@
    "firstName": "Henny Ella",
    "code": "NOR",
    "team": "Norway",
-   "goals": 51
+   "goals": 64
   },
   {
    "rank": 3,
@@ -21724,6 +22040,15 @@
   },
   {
    "rank": 9,
+   "id": "577430",
+   "lastName": "Bouktit",
+   "firstName": "Sarah",
+   "code": "FRA",
+   "team": "France",
+   "goals": 40
+  },
+  {
+   "rank": 10,
    "id": "562045",
    "lastName": "Kuczora",
    "firstName": "Csenge",
@@ -21732,7 +22057,7 @@
    "goals": 36
   },
   {
-   "rank": 10,
+   "rank": 11,
    "id": "562207",
    "lastName": "Housheer",
    "firstName": "Dione",
@@ -21742,15 +22067,15 @@
   },
   {
    "rank": 11,
-   "id": "577430",
-   "lastName": "Bouktit",
-   "firstName": "Sarah",
+   "id": "553282",
+   "lastName": "Toublanc-Nicolas",
+   "firstName": "Alicia",
    "code": "FRA",
    "team": "France",
-   "goals": 33
+   "goals": 34
   },
   {
-   "rank": 11,
+   "rank": 13,
    "id": "637723",
    "lastName": "Leuchter",
    "firstName": "Viola Charlotte",
@@ -21759,7 +22084,7 @@
    "goals": 33
   },
   {
-   "rank": 11,
+   "rank": 13,
    "id": "627327",
    "lastName": "Scaglione",
    "firstName": "Julie Mathiesen",
@@ -21768,7 +22093,7 @@
    "goals": 33
   },
   {
-   "rank": 14,
+   "rank": 15,
    "id": "554209",
    "lastName": "Balsam",
    "firstName": "Magda Natalia",
@@ -21777,7 +22102,7 @@
    "goals": 32
   },
   {
-   "rank": 14,
+   "rank": 15,
    "id": "571123",
    "lastName": "Lerby",
    "firstName": "Clara",
@@ -21786,7 +22111,7 @@
    "goals": 32
   },
   {
-   "rank": 14,
+   "rank": 15,
    "id": "553090",
    "lastName": "Ostase",
    "firstName": "Lorena Gabriela",
@@ -21795,7 +22120,7 @@
    "goals": 32
   },
   {
-   "rank": 17,
+   "rank": 18,
    "id": "577778",
    "lastName": "Axnér",
    "firstName": "Tyra",
@@ -21804,7 +22129,7 @@
    "goals": 31
   },
   {
-   "rank": 17,
+   "rank": 18,
    "id": "563338",
    "lastName": "Lott",
    "firstName": "Annika",
@@ -21813,7 +22138,7 @@
    "goals": 31
   },
   {
-   "rank": 17,
+   "rank": 18,
    "id": "562150",
    "lastName": "Šošo",
    "firstName": "Matea",
@@ -21822,7 +22147,7 @@
    "goals": 31
   },
   {
-   "rank": 17,
+   "rank": 18,
    "id": "553118",
    "lastName": "Stanko",
    "firstName": "Tjaša",
@@ -21831,16 +22156,7 @@
    "goals": 31
   },
   {
-   "rank": 17,
-   "id": "553282",
-   "lastName": "Toublanc-Nicolas",
-   "firstName": "Alicia",
-   "code": "FRA",
-   "team": "France",
-   "goals": 31
-  },
-  {
-   "rank": 17,
+   "rank": 18,
    "id": "545354",
    "lastName": "Mugosa",
    "firstName": "Dijana",
@@ -21876,7 +22192,25 @@
    "goals": 30
   },
   {
-   "rank": 26,
+   "rank": 23,
+   "id": "570753",
+   "lastName": "Rushfeldt Deila",
+   "firstName": "Thale",
+   "code": "NOR",
+   "team": "Norway",
+   "goals": 30
+  },
+  {
+   "rank": 27,
+   "id": "560077",
+   "lastName": "Dale",
+   "firstName": "Kari Brattset",
+   "code": "NOR",
+   "team": "Norway",
+   "goals": 29
+  },
+  {
+   "rank": 28,
    "id": "524986",
    "lastName": "Döll",
    "firstName": "Antje",
@@ -21885,7 +22219,7 @@
    "goals": 28
   },
   {
-   "rank": 27,
+   "rank": 29,
    "id": "560456",
    "lastName": "Højlund",
    "firstName": "Mie Enggrob",
@@ -21894,7 +22228,7 @@
    "goals": 27
   },
   {
-   "rank": 27,
+   "rank": 29,
    "id": "545426",
    "lastName": "Kobylinska",
    "firstName": "Monika",
@@ -21903,7 +22237,16 @@
    "goals": 27
   },
   {
-   "rank": 27,
+   "rank": 29,
+   "id": "553980",
+   "lastName": "Valentini",
+   "firstName": "Chloé",
+   "code": "FRA",
+   "team": "France",
+   "goals": 27
+  },
+  {
+   "rank": 29,
    "id": "569137",
    "lastName": "van der Vliet",
    "firstName": "Nikita",
@@ -21912,25 +22255,16 @@
    "goals": 27
   },
   {
-   "rank": 30,
-   "id": "570753",
-   "lastName": "Rushfeldt Deila",
-   "firstName": "Thale",
+   "rank": 29,
+   "id": "545392",
+   "lastName": "Venn",
+   "firstName": "Kristin",
    "code": "NOR",
    "team": "Norway",
-   "goals": 26
+   "goals": 27
   },
   {
-   "rank": 31,
-   "id": "560077",
-   "lastName": "Dale",
-   "firstName": "Kari Brattset",
-   "code": "NOR",
-   "team": "Norway",
-   "goals": 25
-  },
-  {
-   "rank": 31,
+   "rank": 34,
    "id": "545375",
    "lastName": "Dulfer",
    "firstName": "Kelly",
@@ -21939,7 +22273,7 @@
    "goals": 25
   },
   {
-   "rank": 31,
+   "rank": 34,
    "id": "561992",
    "lastName": "Hagesø",
    "firstName": "Helena Elver",
@@ -21948,31 +22282,13 @@
    "goals": 25
   },
   {
-   "rank": 31,
-   "id": "553980",
-   "lastName": "Valentini",
-   "firstName": "Chloé",
+   "rank": 36,
+   "id": "571064",
+   "lastName": "Granier",
+   "firstName": "Lucie",
    "code": "FRA",
    "team": "France",
-   "goals": 25
-  },
-  {
-   "rank": 35,
-   "id": "554737",
-   "lastName": "Lindqvist",
-   "firstName": "Emma",
-   "code": "SWE",
-   "team": "Sweden",
-   "goals": 23
-  },
-  {
-   "rank": 36,
-   "id": "567211",
-   "lastName": "Godec",
-   "firstName": "Ivana",
-   "code": "MNE",
-   "team": "Montenegro",
-   "goals": 22
+   "goals": 24
   },
   {
    "rank": 36,
@@ -21981,16 +22297,7 @@
    "firstName": "Emilie Margrethe",
    "code": "NOR",
    "team": "Norway",
-   "goals": 22
-  },
-  {
-   "rank": 36,
-   "id": "545427",
-   "lastName": "Kochaniak",
-   "firstName": "Karolina Marta",
-   "code": "POL",
-   "team": "Poland",
-   "goals": 22
+   "goals": 24
   },
   {
    "rank": 36,
@@ -21999,10 +22306,37 @@
    "firstName": "Nora",
    "code": "NOR",
    "team": "Norway",
+   "goals": 24
+  },
+  {
+   "rank": 39,
+   "id": "554737",
+   "lastName": "Lindqvist",
+   "firstName": "Emma",
+   "code": "SWE",
+   "team": "Sweden",
+   "goals": 23
+  },
+  {
+   "rank": 40,
+   "id": "567211",
+   "lastName": "Godec",
+   "firstName": "Ivana",
+   "code": "MNE",
+   "team": "Montenegro",
    "goals": 22
   },
   {
    "rank": 40,
+   "id": "545427",
+   "lastName": "Kochaniak",
+   "firstName": "Karolina Marta",
+   "code": "POL",
+   "team": "Poland",
+   "goals": 22
+  },
+  {
+   "rank": 42,
    "id": "546185",
    "lastName": "Jerábková",
    "firstName": "Markéta",
@@ -22011,7 +22345,7 @@
    "goals": 21
   },
   {
-   "rank": 40,
+   "rank": 42,
    "id": "561990",
    "lastName": "Jörgensen",
    "firstName": "Kristina",
@@ -22020,7 +22354,7 @@
    "goals": 21
   },
   {
-   "rank": 40,
+   "rank": 42,
    "id": "637377",
    "lastName": "Kosovac",
    "firstName": "Kala",
@@ -22029,16 +22363,7 @@
    "goals": 21
   },
   {
-   "rank": 40,
-   "id": "545392",
-   "lastName": "Venn",
-   "firstName": "Kristin",
-   "code": "NOR",
-   "team": "Norway",
-   "goals": 21
-  },
-  {
-   "rank": 44,
+   "rank": 45,
    "id": "637289",
    "lastName": "Boiciuc",
    "firstName": "Alisia Lorena",
@@ -22047,7 +22372,7 @@
    "goals": 20
   },
   {
-   "rank": 44,
+   "rank": 45,
    "id": "562001",
    "lastName": "Friis",
    "firstName": "Emma Cecilie Uhrskov",
@@ -22056,7 +22381,16 @@
    "goals": 20
   },
   {
-   "rank": 44,
+   "rank": 45,
+   "id": "578294",
+   "lastName": "Grandveau",
+   "firstName": "Léna",
+   "code": "FRA",
+   "team": "France",
+   "goals": 20
+  },
+  {
+   "rank": 45,
    "id": "685449",
    "lastName": "Njinkeu",
    "firstName": "Farrelle Alicia",
@@ -22065,7 +22399,7 @@
    "goals": 20
   },
   {
-   "rank": 47,
+   "rank": 49,
    "id": "599720",
    "lastName": "Birtic",
    "firstName": "Klara",
@@ -22074,34 +22408,58 @@
    "goals": 19
   },
   {
-   "rank": 47,
+   "rank": 49,
    "id": "562106",
    "lastName": "Brnovic",
    "firstName": "Tatjana",
    "code": "MNE",
    "team": "Montenegro",
    "goals": 19
-  },
-  {
-   "rank": 47,
-   "id": "571064",
-   "lastName": "Granier",
-   "firstName": "Lucie",
-   "code": "FRA",
-   "team": "France",
-   "goals": 19
-  },
-  {
-   "rank": 47,
-   "id": "564720",
-   "lastName": "Hansson",
-   "firstName": "Elin",
-   "code": "SWE",
-   "team": "Sweden",
-   "goals": 19
   }
  ],
  "news": [
+  {
+   "title": "Summary: France and Germany book tickets to the final",
+   "link": "https://www.eurohandball.com/article/051459/Summary%3a+France+and+Germany+book+tickets+to+the+final",
+   "description": "Live coverage of the Women’s EHF EURO 2026 semi-finals on Friday, when Germany and France took thrilling wins to secure seats in the final",
+   "date": "2026-12-18T22:00:00.000Z"
+  },
+  {
+   "title": "France upset Norway in overtime thriller to join Germany in final",
+   "link": "https://www.eurohandball.com/article/051463/France+upset+Norway+in+overtime+thriller+to+join+Germany+in+final",
+   "description": "The 2018 champions reach the final for the second time and aim for their second Women’s EHF EURO title, after dethroning Norway",
+   "date": "2026-12-18T21:35:00.000Z"
+  },
+  {
+   "title": "Germany down Hungary to return to EHF EURO final after 32 years",
+   "link": "https://www.eurohandball.com/article/051462/Germany+down+Hungary+to+return+to+EHF+EURO+final+after+32+years",
+   "description": "The 1994 silver medallists will play either Norway or France for gold at the Women’s EHF EURO 2026",
+   "date": "2026-12-18T18:25:00.000Z"
+  },
+  {
+   "title": "Denmark edge the Netherlands to place fifth at EHF EURO",
+   "link": "https://www.eurohandball.com/article/051461/Denmark+edge+the+Netherlands+to+place+fifth+at+EHF+EURO",
+   "description": "Consolation for 2024 silver medallists as they win the opening game of the final weekend in Katowice",
+   "date": "2026-12-18T15:40:00.000Z"
+  },
+  {
+   "title": "Women's EHF EURO 2026 post-match flash quotes: 18 December",
+   "link": "https://www.eurohandball.com/article/051460/Women%27s+EHF+EURO+2026+post-match+flash+quotes%3a+18+December",
+   "description": "Comments from players and coaches after semi-finals and the 5/6 placement match at the Women's EHF EURO 2026",
+   "date": "2026-12-18T15:30:00.000Z"
+  },
+  {
+   "title": "Who tops the final weekend power rankings?",
+   "link": "https://www.eurohandball.com/article/051458/Who+tops+the+final+weekend+power+rankings%3f",
+   "description": "See which teams climbed or fell in the power rankings before the last five EHF EURO matches throw off",
+   "date": "2026-12-18T11:10:00.000Z"
+  },
+  {
+   "title": "Women's EHF EURO 2026 morning briefing: Friday 18 December",
+   "link": "https://www.eurohandball.com/article/051457/Women%27s+EHF+EURO+2026+morning+briefing%3a+Friday+18+December",
+   "description": "It's semi-finals day at the Women's EHF EURO 2026; here is the morning briefing, featuring key facts and stats before the matches",
+   "date": "2026-12-18T08:40:00.000Z"
+  },
   {
    "title": "Women's Handball Conference: visibility, role models and the power to inspire",
    "link": "https://www.eurohandball.com/article/051456/Women%27s+Handball+Conference%3a+visibility%2c+role+models+and+the+power+to+inspire",
@@ -22209,48 +22567,6 @@
    "link": "https://www.eurohandball.com/article/051438/What+teams+in+group+II+need+to+make+the+final+weekend",
    "description": "Find out how either of Hungary or Montenegro can join Norway in the Women's EHF EURO 2026 semi-finals",
    "date": "2026-12-16T08:45:00.000Z"
-  },
-  {
-   "title": "Women's EHF EURO 2026 morning briefing: Wednesday 16 December",
-   "link": "https://www.eurohandball.com/article/051436/Women%27s+EHF+EURO+2026+morning+briefing%3a+Wednesday+16+December",
-   "description": "Get ready for the last day of main round action at the Women's EHF EURO 2026 with the morning briefing, featuring key facts and stats before the matches",
-   "date": "2026-12-16T08:00:00.000Z"
-  },
-  {
-   "title": "Summary: Germany, Hungary joined Norway in semi-finals line-up",
-   "link": "https://www.eurohandball.com/article/051428/Summary%3a+Germany%2c+Hungary+joined+Norway+in+semi-finals+line-up",
-   "description": "Live coverage of day 13 of the Women’s EHF EURO 2026, as teams in main round groups I and II fought for points and final weekend tickets",
-   "date": "2026-12-15T21:25:00.000Z"
-  },
-  {
-   "title": "Germany reach their first EHF EURO semi-final since 2008",
-   "link": "https://www.eurohandball.com/article/051435/Germany+reach+their+first+EHF+EURO+semi-final+since+2008",
-   "description": "A draw against Croatia would have been enough, but Germany made no mistakes as they progress to the knockouts",
-   "date": "2026-12-15T21:10:00.000Z"
-  },
-  {
-   "title": "Norway beat Hungary to secure group I win",
-   "link": "https://www.eurohandball.com/article/051434/Norway+beat+Hungary+to+secure+group+I+win",
-   "description": "Both teams had already qualified for the semi-finals at the Women’s EHF EURO 2026",
-   "date": "2026-12-15T20:35:00.000Z"
-  },
-  {
-   "title": "Montenegro’s defeat by Denmark sends Hungary to semi-finals",
-   "link": "https://www.eurohandball.com/article/051432/Montenegro%e2%80%99s+defeat+by+Denmark+sends+Hungary+to+semi-finals",
-   "description": "Montenegro are out, Denmark will play 5/6 placement match at final weekend of Women’s EHF EURO 2026",
-   "date": "2026-12-15T18:10:00.000Z"
-  },
-  {
-   "title": "Women's EHF EURO 2026 post-match flash quotes: 15 December",
-   "link": "https://www.eurohandball.com/article/051430/Women%27s+EHF+EURO+2026+post-match+flash+quotes%3a+15+December",
-   "description": "Comments from players and coaches after main round group I and II matches at the Women's EHF EURO 2026",
-   "date": "2026-12-15T16:00:00.000Z"
-  },
-  {
-   "title": "Crina Pintea bids farewell with a win as Romania beat Spain",
-   "link": "https://www.eurohandball.com/article/051429/Crina+Pintea+bids+farewell+with+a+win+as+Romania+beat+Spain",
-   "description": "Both teams were already out of the race for the final weekend at the Women’s EHF EURO 2026, but Romania took a final victory",
-   "date": "2026-12-15T15:40:00.000Z"
   }
  ]
 }
